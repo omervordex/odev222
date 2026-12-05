@@ -336,6 +336,10 @@
     });
     ask.hidden = true;
     result.hidden = false;
+    result.classList.remove('is-changing');
+    window.requestAnimationFrame(function () {
+      result.classList.add('is-changing');
+    });
   }
 
   prev.addEventListener('click', function () {
